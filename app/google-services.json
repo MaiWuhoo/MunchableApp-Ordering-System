@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "firebase_url": "https://munchableappnew-default-rtdb.firebaseio.com",
+    "project_number": "156414067843",
+    "project_id": "muncableappnewlatest",
+    "storage_bucket": "muncableappnewlatest.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:211245086147:android:39c0d45c325ed472df3976",
+        "android_client_info": {
+          "package_name": "com.example.munchableappnew"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJY3mWLVlPkmr3dToEDtuo2yVuQoVus98"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
